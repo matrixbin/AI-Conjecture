@@ -24,3 +24,4 @@
 | 猜想名 | 猜想概述 | 猜想状态 | AI | 辅助提出人 | 提出日期 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [最方矩形猜想](./Most_Square_Rectangle_Conjecture_Unproven/README.md) | 任取正整数 $n$，拆为最接近的因数对 $n=a\times b\ (a\le b)$ 并迭代 $f(n)=2b+1$，猜想所有正整数最终均进入循环 $19 \to 39 \to 27 \to 19$。 | 未被证明 | Gemini Neon | Matrixbin | 2026-12-16 |
+| [素数婚配猜想](./Prime_Marriage_Conjecture_Unproven/README.md) | 将 $1 \sim 2n$ 两两配对为 $n$ 组 $(a_i, b_i)$，猜想总存在至少一种配对方案使所有 $a_i b_i + 1$ 均为质数。 | 未被证明 | Gemini Neon | Matrixbin | 2026-12-16 |
