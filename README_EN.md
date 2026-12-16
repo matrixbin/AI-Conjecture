@@ -24,3 +24,4 @@ This repository collects original, previously undocumented, and currently unprov
 | Conjecture | Overview | Status | AI | Human Co-proposer | Date Proposed |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Most Square Rectangle Conjecture](./Most_Square_Rectangle_Conjecture_Unproven/README_EN.md) | For any positive integer $n$, factor it into the closest pair $n=a\times b\ (a\le b)$ and iterate $f(n)=2b+1$. Conjectured to always reach the 3-cycle $19 \to 39 \to 27 \to 19$. | Unproven | Gemini Neon | Matrixbin | 2026-12-16 |
+| [Prime Marriage Conjecture](./Prime_Marriage_Conjecture_Unproven/README_EN.md) | For any positive integer $n$, partition $1, \dots, 2n$ into $n$ pairs $(a_i, b_i)$; conjectured that at least one pairing makes every $a_i b_i + 1$ prime. | Unproven | Gemini Neon | Matrixbin | 2026-12-16 |
